@@ -34,3 +34,14 @@ Make sure "Andriod SDK" Is checked off at the box, then press **Next**, and **Ne
 ![image](https://user-images.githubusercontent.com/68248147/191657692-6bc643c7-2237-4f3a-b909-8e61720ec8b9.png)
 
 Read and accept the terms and conditions shown, and after doing that, the needed Andriod SDK is installed. 
+
+Once it's done downloading, you'll get this screen, just press "Finish"
+![image](https://user-images.githubusercontent.com/68248147/191657922-0d4f18a7-0814-4646-b631-77f12a884285.png)
+
+After you press Finish you're back to the Andriod SDK window, you'll have to install the package **Andriod 10.0 (Q)** shown below, since that's the OS the phones, driver hubs, and control stations are on. Then press "OK" then confirm the change.
+![image](https://user-images.githubusercontent.com/68248147/191658136-ddcca865-0773-49e5-9785-5fb4a35b15b6.png)
+![image](https://user-images.githubusercontent.com/68248147/191658329-63008c96-54ec-439a-949a-7d11db4927d5.png)
+
+Congrats, you've installed and configured Andriod Studio for FTC, onto the next part. 
+
+
