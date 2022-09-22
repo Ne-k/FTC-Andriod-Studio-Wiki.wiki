@@ -14,6 +14,7 @@ You can start off by installing Andriod Studio from the provided link above in I
 once you launch the setup executable you can install Andriod Studio with the default settings. 
 
 With Andriod Studio successfully installed and launched, you can go into the unzipped FTC Robot Controller folder which should look something like this
+
 ![image](https://user-images.githubusercontent.com/68248147/191654963-b12b5806-833b-4b7f-8557-51120047b95d.png)
 
 and open it in Andriod Studio. 
