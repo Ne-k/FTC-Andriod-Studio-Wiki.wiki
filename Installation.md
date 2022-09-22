@@ -92,4 +92,6 @@ import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 below ```package org.firstinspires.ftc.teamcode;``` which should look like 
 ![image](https://user-images.githubusercontent.com/68248147/191661425-2f260fe1-717f-4103-9af0-f5c57694cbca.png)
 
+Depending on if you want to create an OpMode or Autonomous mode you'll have to use the following for the control hub to know which is which:
+`@TeleOp` or `@Autonomous` below the imports. 
 
