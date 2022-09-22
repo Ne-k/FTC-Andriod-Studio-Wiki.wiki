@@ -69,6 +69,7 @@ You can now take a look at your project directory found here
 ![image](https://user-images.githubusercontent.com/68248147/191659993-f7cee74d-d00e-4464-9438-a1b3f1108fec.png)
 
 The folder you'll be using the most is the folder called **TeamCode**, you can double-click on the folder and open Java inside the TeamCode folder, it should look like this 
+
 ![image](https://user-images.githubusercontent.com/68248147/191660184-86663837-ace7-4096-9f85-c8816b25d181.png)
 
 The place you'll be keeping your Opmode and autonomous files is inside **org.firstinspires.ftc.teamcode** or **org > firstinspires > ftc > teamcode**
