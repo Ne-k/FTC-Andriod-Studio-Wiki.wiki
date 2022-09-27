@@ -86,3 +86,13 @@ below ```package org.firstinspires.ftc.teamcode;``` which should look like
 
 Depending on if you want to create an OpMode or Autonomous mode you'll have to use the following for the control hub to know which is which:
 `@TeleOp` or `@Autonomous` below the imports, you can also add metadata like for example: `@TeleOp(name="name", group="Iterative Opmode")`, or just leave it as @TeleOp
+
+# Deploying the code to the robot
+
+Once you've made your code for the robot, the next thing to do is to deploy the code to the REV control hub, you *can* deploy the code to an android moto phone, though through my testing it hasn't had any successful outcome. 
+
+To deploy the code, you'll have to connect your computer **to the REV control hub** by a USB C cable, once you connect and android studio shows that you connected, you can press the play button right next to where Andriod Studio shows the devices at the top 
+
+![image](https://user-images.githubusercontent.com/68248147/192423458-f993b5ff-2d15-41db-b6ba-aa8c11028323.png)
+
+Deploying the code will take a bit, but at the bottom right corner, right next to the event log it'll show the status of the installation. 
