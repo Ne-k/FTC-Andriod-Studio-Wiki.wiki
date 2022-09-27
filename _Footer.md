@@ -1,0 +1,1 @@
+If you have any issues with Andriod Studio throw it into [issues](https://github.com/Ne-k/FTC-Andriod-Studio-Wiki/issues) since there's a chance that I've run into that problem before. 
