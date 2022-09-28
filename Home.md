@@ -3,4 +3,4 @@
 > This is pretty much a "how to" on utilizing [Andriod Studio](https://developer.android.com/studio) to deploy code from your computer/laptop directly to the robot without having to use OnBotJava since it's a pain from what I'm told.
 
 * [Installation](https://github.com/Ne-k/FTC-Andriod-Studio-Wiki/wiki/Installation)
-* [Andriod Studio Setup]
+* [Andriod Studio Setup](https://github.com/Ne-k/FTC-Andriod-Studio-Wiki/wiki/Andriod-Studio)
